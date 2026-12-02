@@ -11,7 +11,7 @@ class AnthropicLlmClient(LlmClient):
         self.client = Anthropic(
             api_key=os.environ["ANTHROPIC_API_KEY"]
         )
-        self.model = model or "claude-sonnet-4-6"
+        self.model = model or "claude-haiku-4-5-20251001"
 
     def generate(self, prompt: str) -> str:
         response = self.client.messages.create(

@@ -24,7 +24,7 @@ class ClaudeLlmClient(LlmClient):
             model
             or os.getenv(
                 "ANTHROPIC_MODEL",
-                "claude-sonnet-4-6",
+                "claude-haiku-4-5-20251001",
             )
         )
         self.generation_settings = {"max_tokens": 4096}
